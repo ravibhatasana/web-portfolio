@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ravi Bhatasana | Django Developer Portfolio</title>
+  <meta name="description" content="Ravi Bhatasana is a fresher Django Developer and Founder of Qbix Solutions based in Morbi, Gujarat. Explore Django projects, internship experience, and contact details." />
+  <meta name="keywords" content="Ravi Bhatasana, Django Developer, Python Developer, Web Developer, Qbix Solutions, Morbi Gujarat, Fresher Django" />
+  <meta name="author" content="Ravi Bhatasana" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta property="og:title" content="Ravi Bhatasana | Django Developer" />
+  <meta property="og:description" content="Fresher Django Developer portfolio with real-world projects, internship experience, and live deployments." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ravibhatasana.pythonanywhere.com" />
+  <meta property="og:image" content="https://ravibhatasana.pythonanywhere.com/assets/Profile%20Image.webp" />
+  <meta property="og:locale" content="en_IN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ravi Bhatasana | Django Developer" />
+  <meta name="twitter:description" content="Fresher Django Developer portfolio with internship and production-ready web projects." />
+  <meta name="twitter:image" content="https://ravibhatasana.pythonanywhere.com/assets/Profile%20Image.webp" />
+  <link rel="canonical" href="https://ravibhatasana.pythonanywhere.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ravi Bhatasana",
+    "jobTitle": "Django Developer (Fresher) | Web Developer | Founder @ Qbix Solutions",
+    "url": "https://ravibhatasana.pythonanywhere.com",
+    "email": "ravibhatasana@gmail.com",
+    "telephone": "+91 90165 92958",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Morbi",
+      "addressRegion": "Gujarat",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://linkedin.com/in/ravi-bhatasana-179273340",
+      "https://qbixsolutions.pythonanywhere.com",
+      "https://ravibhatasana.pythonanywhere.com"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-brand">RB | Django Dev</div>
+  </div>
+
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="#home" aria-label="Go to home">
+        <span class="logo-mark">RB</span>
+        Ravi Bhatasana
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a class="btn btn-outline resume-btn" href="assets/Ravi_Bhatasana_Resume.pdf" download>Download Resume</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-left reveal">
+          <span class="kicker">Django Portfolio</span>
+          <h1 class="hero-title"><span class="hero-name" data-text="Ravi Bhatasana">Ravi Bhatasana</span><br /><strong>Django Developer</strong></h1>
+
+          <div class="typing-row">
+            <span class="typing-prefix">&gt; role =</span>
+            <span class="typing-text" id="typingText" aria-live="polite"></span>
+          </div>
+
+          <p class="hero-copy">
+            Fresher Django Developer focused on building practical web applications with clean backend architecture,
+            responsive frontend UI, and SEO-aware deployment strategies. Founder of Qbix Solutions and actively building live products.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-outline" href="#contact">Hire Me</a>
+            <a class="btn btn-cyan whatsapp-btn" href="https://wa.me/919016592958" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+
+          <div class="hero-meta">
+            <span>Location: Morbi, Gujarat</span>
+            <span>Email: ravibhatasana@gmail.com</span>
+            <span>Portfolio: ravibhatasana.pythonanywhere.com</span>
+          </div>
+        </div>
+
+        <aside class="code-card reveal" aria-label="Developer profile code card">
+          <div class="code-top">
+            <span class="dots"><i></i><i></i><i></i></span>
+            profile.py
+          </div>
+          <div class="code-body">
+            <div><span class="line-kw">class</span> <span class="line-fn">Developer</span>:</div>
+            <div>&nbsp;&nbsp;name = <span class="line-str">"Ravi Bhatasana"</span></div>
+            <div>&nbsp;&nbsp;stack = [<span class="line-str">"Python"</span>, <span class="line-str">"Django"</span>, <span class="line-str">"MySQL"</span>]</div>
+            <div>&nbsp;&nbsp;role = <span class="line-str">"Founder @ Qbix Solutions"</span></div>
+            <div>&nbsp;&nbsp;status = <span class="line-str">"Open to opportunities"</span></div>
+            <br />
+            <div><span class="line-cm"># Building scalable apps with Django</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">About</span>
+          <h2>Who I Am</h2>
+        </div>
+
+        <div class="about-wrap">
+          <div class="profile reveal">
+            <img src="assets/Profile Image.webp" alt="Ravi Bhatasana profile" loading="lazy" decoding="async" />
+            <p class="placeholder">Django Developer | Founder @ Qbix Solutions</p>
+          </div>
+
+          <div class="about-box glass reveal">
+            <p class="about-text">
+              I am Ravi Bhatasana, a fresher Django Developer and Web Developer with hands-on project delivery experience.
+              My work blends backend logic, frontend structure, deployment execution, and SEO implementation for business outcomes.
+            </p>
+            <p class="about-text">
+              I completed BCA with 7.88 CGPA and currently pursuing MCA. Along with my internship experience at Maxgen Technology,
+              I run Qbix Solutions where I build and deploy websites for real clients.
+            </p>
+
+            <div>
+              <span class="chip">Python</span>
+              <span class="chip">Django</span>
+              <span class="chip">Bootstrap</span>
+              <span class="chip">SQLite</span>
+              <span class="chip">MySQL</span>
+              <span class="chip">SEO</span>
+              <span class="chip">PythonAnywhere</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Skills</span>
+          <h2>Technical Stack</h2>
+          <p class="muted">Core development, tools, and supporting skills for production-ready Django projects.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3>Backend &amp; Database <span class="float-icon" aria-hidden="true">⚙</span></h3>
+            <div class="skill-pill-wrap">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">Django</span>
+              <span class="skill-pill">MySQL</span>
+              <span class="skill-pill">SQLite</span>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-row">
+                <div class="progress-label"><span>Django</span><span>90%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="90"></div></div>
+              </div>
+              <div class="progress-row">
+                <div class="progress-label"><span>Python</span><span>88%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="88"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Frontend <span class="float-icon" aria-hidden="true">▣</span></h3>
+            <div class="skill-pill-wrap">
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+              <span class="skill-pill">JavaScript (Basic)</span>
+              <span class="skill-pill">Bootstrap</span>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-row">
+                <div class="progress-label"><span>Frontend Build</span><span>85%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="85"></div></div>
+              </div>
+              <div class="progress-row">
+                <div class="progress-label"><span>Bootstrap</span><span>86%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="86"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Tools &amp; Productivity <span class="float-icon" aria-hidden="true">✦</span></h3>
+            <div class="skill-pill-wrap">
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">Jira</span>
+              <span class="skill-pill">PythonAnywhere</span>
+              <span class="skill-pill">SEO</span>
+              <span class="skill-pill">Canva</span>
+              <span class="skill-pill">Premiere Pro</span>
+              <span class="skill-pill">CapCut</span>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-row">
+                <div class="progress-label"><span>Deployment</span><span>84%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="84"></div></div>
+              </div>
+              <div class="progress-row">
+                <div class="progress-label"><span>SEO</span><span>80%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="80"></div></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Projects</span>
+          <h2>Featured Work</h2>
+          <p class="muted">Production-focused Django projects with live deployments and business relevance.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal tilt-card">
+            <h3>Qbix Solutions Website</h3>
+            <p>
+              SEO-focused company website built with Django and Bootstrap. Ranked in top 10 Google results for branded keywords
+              and optimized for lead capture.
+            </p>
+            <div class="tags">
+              <span class="tag">Django</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">SEO</span>
+            </div>
+            <a class="btn btn-outline live-link" href="https://qbixsolutions.pythonanywhere.com" target="_blank" rel="noopener">Live Project <span class="arrow">→</span></a>
+          </article>
+
+          <article class="project-card reveal tilt-card">
+            <h3>ELECTRO E-commerce</h3>
+            <p>
+              Internship project at Maxgen Technology featuring full product catalog, cart, checkout flow, and Razorpay payment gateway.
+              Deployed on PythonAnywhere.
+            </p>
+            <div class="tags">
+              <span class="tag">Django</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Razorpay</span>
+              <span class="tag">PythonAnywhere</span>
+            </div>
+            <a class="btn btn-outline live-link" href="https://www.pythonanywhere.com" target="_blank" rel="noopener">Deployment Platform <span class="arrow">→</span></a>
+          </article>
+
+          <article class="project-card reveal tilt-card">
+            <h3>Kanaiya Physiotherapy Clinic</h3>
+            <p>
+              Full clinic website with appointment booking, 6 service categories, and local SEO implementation. Built for real-world use
+              and deployed live.
+            </p>
+            <div class="tags">
+              <span class="tag">Django</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">Local SEO</span>
+            </div>
+            <a class="btn btn-outline live-link" href="https://kanaiyaphysiotherapy.pythonanywhere.com" target="_blank" rel="noopener">Live Project <span class="arrow">→</span></a>
+          </article>
+
+          <article class="project-card reveal tilt-card">
+            <h3>Ceramic Tiles Business Website</h3>
+            <p>
+              Responsive mobile-first business website for ceramic tiles product presentation with fast loading, clean UI, and practical
+              product browsing flow.
+            </p>
+            <div class="tags">
+              <span class="tag">Django</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Bootstrap</span>
+            </div>
+            <a class="btn btn-outline live-link" href="#contact">Request Case Study <span class="arrow">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Experience</span>
+          <h2>Career Journey</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal from-left">
+            <h3>Founder &amp; Lead Developer, Qbix Solutions</h3>
+            <span class="period">2024 - Present | Morbi</span>
+            <p>
+              Building and deploying business websites with Django, SQLite, Bootstrap, and SEO strategy. Handling full lifecycle
+              from requirement gathering to live deployment and iteration.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal from-right">
+            <h3>Junior Django Developer Intern, Maxgen Technology Pvt. Ltd.</h3>
+            <span class="period">2024 | Ahmedabad</span>
+            <p>
+              Worked on Django-based e-commerce development including cart, checkout, and Razorpay integration while learning
+              deployment and team workflow best practices.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Education</span>
+          <h2>Academic Background</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="edu-card reveal">
+            <h3>MCA - B.H. Gardi College, Rajkot</h3>
+            <div class="meta">2025 - 2027 | Ongoing</div>
+            <p>Master of Computer Applications with focus on advanced software development and scalable application architecture.</p>
+          </article>
+
+          <article class="edu-card reveal">
+            <h3>BCA - OMVVIM College, Morbi</h3>
+            <div class="meta">2022 - 2025 | CGPA: 7.88/10</div>
+            <p>Strong fundamentals in programming, database systems, web technologies, and project development methodologies.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Contact</span>
+          <h2>Let’s Build Something Useful</h2>
+          <p class="muted">Open to Django Developer opportunities, internships, freelance projects, and collaborations.</p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-card reveal">
+            <h3 style="font-family: JetBrains Mono, monospace; margin-bottom: 10px;">Direct Contact</h3>
+            <p>Reach out directly for project discussion or job opportunities.</p>
+            <ul class="contact-list">
+              <li>Email: <a href="mailto:ravibhatasana@gmail.com">ravibhatasana@gmail.com</a></li>
+              <li>WhatsApp: <a href="https://wa.me/919016592958" target="_blank" rel="noopener">+91 90165 92958</a></li>
+              <li>LinkedIn: <a href="https://linkedin.com/in/ravi-bhatasana-179273340" target="_blank" rel="noopener">linkedin.com/in/ravi-bhatasana-179273340</a></li>
+              <li>Agency: <a href="https://qbixsolutions.pythonanywhere.com" target="_blank" rel="noopener">qbixsolutions.pythonanywhere.com</a></li>
+            </ul>
+            <a class="btn btn-primary whatsapp-btn" href="https://wa.me/919016592958" target="_blank" rel="noopener">Message on WhatsApp</a>
+          </aside>
+
+          <div class="form-card reveal">
+            <h3 style="font-family: JetBrains Mono, monospace; margin-bottom: 12px;">Quick Message</h3>
+            <form id="contactForm" novalidate>
+              <div>
+                <label for="name">Your Name</label>
+                <input id="name" name="name" type="text" required placeholder="Enter your name" />
+              </div>
+
+              <div>
+                <label for="email">Your Email</label>
+                <input id="email" name="email" type="email" required placeholder="Enter your email" />
+              </div>
+
+              <div>
+                <label for="subject">Subject</label>
+                <input id="subject" name="subject" type="text" required placeholder="Project or opportunity" />
+              </div>
+
+              <div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required placeholder="Tell me about your requirement"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary ripple-wrap" id="submitBtn">Send via EmailJS</button>
+              <p class="form-status" id="formStatus"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Ravi Bhatasana | Django Developer | Founder @ Qbix Solutions</p>
+      <div class="footer-socials">
+        <a class="footer-social" href="https://linkedin.com/in/ravi-bhatasana-179273340" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="footer-social" href="https://qbixsolutions.pythonanywhere.com" target="_blank" rel="noopener">Qbix</a>
+        <a class="footer-social" href="mailto:ravibhatasana@gmail.com">Email</a>
+        <a class="footer-social" href="https://wa.me/919016592958" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <p>Copyright <span id="year"></span> Ravi Bhatasana. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

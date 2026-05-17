@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="YouTube thumbnail placeholder">
+  <rect width="1280" height="720" fill="#0d1f3b"/>
+  <rect x="40" y="40" width="1200" height="640" rx="24" fill="#143055"/>
+  <polygon points="590,300 590,420 710,360" fill="#33c7ff"/>
+  <text x="640" y="530" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="54" fill="#dff4ff">YouTube Video 01</text>
+</svg>
